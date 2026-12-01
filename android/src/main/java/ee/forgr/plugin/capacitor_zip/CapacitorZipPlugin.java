@@ -26,7 +26,7 @@ import net.lingala.zip4j.progress.ProgressMonitor;
 @CapacitorPlugin(name = "CapacitorZip")
 public class CapacitorZipPlugin extends Plugin {
 
-    private final String pluginVersion = "8.2.5";
+    private final String pluginVersion = "9.0.0";
 
     @PluginMethod
     public void zip(PluginCall call) {
