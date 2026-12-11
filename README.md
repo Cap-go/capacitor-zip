@@ -119,6 +119,15 @@ try {
 
 ## API
 
+<!-- capgo-related-plugins:start -->
+## Related Capgo Plugins
+
+### Related & complementary Capgo plugins
+
+- [`@capgo/capacitor-file`](https://github.com/Cap-go/capacitor-file) ([docs](https://capgo.app/docs/plugins/file/)) — Zipping and unzipping archives on iOS, Android, and Web. Archive compression/extraction companion to `capacitor-file` and `capacitor-downloader`.
+
+<!-- capgo-related-plugins:end -->
+
 <docgen-index>
 
 * [`addListener('progress', ...)`](#addlistenerprogress-)
